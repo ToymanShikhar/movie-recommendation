@@ -1,0 +1,19 @@
+# Core Framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Database
+motor>=3.3.2
+pymongo>=4.6.0
+
+# LLM and AI
+langchain>=0.1.0
+langchain-google-genai>=0.0.6
+langchain-core>=0.1.0
+langgraph>=0.0.20
+langsmith>=0.4.13
+
+# HTTP Client
+httpx>=0.25.2
